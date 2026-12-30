@@ -4,6 +4,8 @@
 
 All 39 are registered and active on Telegraph's devnode registry, owner `0x75FB8d9331861efA58c33e31e8DeC87690546De8`. 35 passed validation outright; the other 4 came back inconclusive and are active.
 
+**Live page:** <https://tradeargusio.xyz/#/miners>, with each miner's registry status read live and a Try it button that asks it.
+
 Every miner has its own folder with its YAML, exactly as registered (same sha256 as the registry's `yaml_hash`), and a short README with the intent, a live example and the registry link.
 
 ## Miners
