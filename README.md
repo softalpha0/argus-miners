@@ -8,6 +8,10 @@ All 39 are registered and active on Telegraph's devnode registry, owner `0x75FB8
 
 Every miner has its own folder with its YAML, exactly as registered (same sha256 as the registry's `yaml_hash`), and a short README with the intent, a live example and the registry link.
 
+## Paid use through Telegraph's MCP
+
+On 30 December 2026 we paid for six questions through the Telegraph MCP, to check two example suppliers. All six were answered, for $0.06 in test USDC. For the two currency questions we named no miner, and Telegraph chose argus-currency-convert both times. These are our own test questions, not outside customers. [Inputs, answers, costs and receipts](evidence/mcp-use.md)
+
 ## Miners
 
 | ID | Miner | Intent | Validation |
