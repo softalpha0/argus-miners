@@ -6,11 +6,25 @@ All 39 are registered and active on Telegraph's devnode registry, owner `0x75FB8
 
 **Live page:** <https://tradeargusio.xyz/#/miners>, with each miner's registry status read live and a Try it button that asks it.
 
+**Demo video:** <https://youtu.be/MzTOJ2_on1U> (2:18)
+
 Every miner has its own folder with its YAML, exactly as registered (same sha256 as the registry's `yaml_hash`), and a short README with the intent, a live example and the registry link.
 
 ## Paid use through Telegraph's MCP
 
-On 30 December 2026 we paid for six questions through the Telegraph MCP, to check two example suppliers. All six were answered, for $0.06 in test USDC. For the two currency questions we named no miner, and Telegraph chose argus-currency-convert both times. These are our own test questions, not outside customers. [Inputs, answers, costs and receipts](evidence/mcp-use.md)
+On 30 and 31 December 2026 (UTC) we put 45 questions to our miners through the Telegraph MCP. 44 were answered, for $0.44 in test USDC. These are our own tests, not customers.
+
+| Test | Questions | Answered | Cost |
+|---|---|---|---|
+| [Checking three example suppliers](evidence/mcp-use.md) | 9 | 9 | $0.09 |
+| [One question to each of the other 36 miners](evidence/mcp-all-miners.md) | 36 | 35 | $0.35 |
+| **Total** | **45** | **44** | **$0.44** |
+
+- **Which miner Telegraph chose:** for the three currency questions we named no miner, and Telegraph chose `argus-currency-convert` each time. We named the miner for all the others.
+- **What failed:** `argus-weather-now`. Telegraph said it could not route the question on all four tries, and didn't charge for them. So 38 of the 39 miners have answered a paid question.
+- **Asked again:** `argus-cve-cvss` rejected the first request's parameters, unbilled, and answered when asked in plain words. It counts as one question.
+
+Both evidence files give the inputs, answers, costs, receipts and links to the public records.
 
 ## Miners
 
